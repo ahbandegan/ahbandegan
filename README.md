@@ -3,7 +3,7 @@
   <!-- Main Title & Role Header (Zero-Breakage Native GitHub Rendering) -->
  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,40:0b192e,100:00e5ff&height=250&section=header&text=AmirHesam%20Bandegan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Architect%20%E2%80%A2%20Mobile%20Engineer&descSize=17&descAlignY=58" width="100%"/>
 
-  <p><b>Android & Mobile Engineer  |  Full-Stack Web Developer  |  Systems Programmer</b></p>
+  <p><b>Android & Mobile Engineer  |  Full-Stack Web Developer</b></p>
 
   <!-- Dynamic Typing Subheading -->
   <a href="https://amirhesambandegan.ir">
@@ -35,7 +35,7 @@
 
 ### ⚡ About Me
 
-I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native Android (Kotlin & Jetpack Compose)**, **Full-Stack Web Engineering (NestJS, Next.js & Node.js)**, and **Linux Systems Programming (C/C++)**. I love turning complex ideas into fast, well-crafted, and scalable products.
+I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native Android (Kotlin & Jetpack Compose)**, **Cross-Platform Mobile (Flutter)**, and **Full-Stack Web Engineering (NestJS, Next.js & Node.js)**. I love turning complex ideas into fast, well-crafted, and scalable products.
 
 - 🛡️ **Creator of [Argus](https://github.com/ahbandegan/argus):** A lightweight C/C++ Linux server security & audit daemon engineered for real-time system telemetry and low-overhead monitoring.
 - 🚀 **Creator of [HesabKetab](https://myket.ir/app/ir.amirhesambandegan.hesabketab):** A comprehensive personal finance & accounting Android app published on Myket.
@@ -109,9 +109,9 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
     </td>
   </tr>
   <tr>
-    <td align="center" width="26%"><b>⚙️ Backend & Systems</b></td>
+    <td align="center" width="26%"><b>⚙️ Backend & APIs</b></td>
     <td align="center" width="74%">
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,python,cpp&theme=dark" alt="Backend Stack" />
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,python&theme=dark" alt="Backend Stack" />
     </td>
   </tr>
   <tr>
@@ -145,7 +145,7 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
 - **Modern Web Portals:** Next.js App Router, React Server Components, Tailwind CSS, and shadcn/ui.
 - **Backend & Real-Time APIs:** NestJS, Node.js, Express, TypeScript, Socket.IO, and Prisma ORM.
 - **Data & Caching Layer:** Relational schema design (PostgreSQL / MySQL), MongoDB, and Redis caching.
-- **Linux & Systems:** C/C++ daemons, Docker containerization, Nginx reverse-proxy configuration, and Linux server administration.
+- **Linux & DevOps:** Docker containerization, Nginx reverse-proxy configuration, and Linux server administration.
 
 </td>
 </tr>
