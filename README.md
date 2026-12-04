@@ -3,11 +3,11 @@
   <!-- Main Title & Role Header (Zero-Breakage Native GitHub Rendering) -->
  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,40:0b192e,100:00e5ff&height=250&section=header&text=AmirHesam%20Bandegan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Architect%20%E2%80%A2%20Mobile%20Engineer&descSize=17&descAlignY=58" width="100%"/>
 
-  <p><b>Android & Mobile Engineer  |  Full-Stack Web Developer</b></p>
+  <p><b>Android & Mobile Engineer  |  Full-Stack Web Developer  |  Systems Programmer</b></p>
 
   <!-- Dynamic Typing Subheading -->
   <a href="https://amirhesambandegan.ir">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=750&lines=Native+Android+Development+(Kotlin+%26+Jetpack+Compose);Full-Stack+Web+Engineering+(Next.js+%7C+Node.js+%7C+TypeScript);Creator+of+HesabKetab%2C+Easify-Android+%26+nodel-cli;Sharing+Knowledge+on+CodeCast+(YouTube+%26+Telegram)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=750&lines=Native+Android+Development+(Kotlin+%26+Jetpack+Compose);Full-Stack+Web+Engineering+(NestJS+%7C+Next.js+%7C+TypeScript);Creator+of+Argus%2C+HesabKetab+%26+Easify-Android;Sharing+Knowledge+on+CodeCast+(YouTube+%26+Telegram)" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -35,8 +35,9 @@
 
 ### ⚡ About Me
 
-I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native Android (Kotlin & Jetpack Compose)**, **Cross-Platform Mobile (Flutter)**, and **Full-Stack Web Engineering (Next.js & Node.js)**. I love turning complex ideas into fast, well-crafted, and scalable products.
+I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native Android (Kotlin & Jetpack Compose)**, **Full-Stack Web Engineering (NestJS, Next.js & Node.js)**, and **Linux Systems Programming (C/C++)**. I love turning complex ideas into fast, well-crafted, and scalable products.
 
+- 🛡️ **Creator of [Argus](https://github.com/ahbandegan/argus):** A lightweight C/C++ Linux server security & audit daemon engineered for real-time system telemetry and low-overhead monitoring.
 - 🚀 **Creator of [HesabKetab](https://myket.ir/app/ir.amirhesambandegan.hesabketab):** A comprehensive personal finance & accounting Android app published on Myket.
 - 📦 **Open-Source Maintainer:** Building developer tools & libraries like **[Easify-Android](https://github.com/ahbandegan/Easify-Android)** and **[nodel-cli](https://github.com/ahbandegan/nodel-cli)**.
 - 🎥 **Content Creator at CodeCast:** Sharing Android architecture tutorials, programming insights, and dev tips on **[YouTube](https://youtube.com/@AHbandegan)** and **[Telegram](https://t.me/CodeCast202)**.
@@ -49,6 +50,15 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🛡️ <a href="https://github.com/ahbandegan/argus">Argus Security Daemon</a></h4>
+      <p>A lightweight, zero-bloat Linux server security &amp; audit daemon written in <b>C/C++</b> for real-time system telemetry, log auditing, and low-overhead resource monitoring.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/ahbandegan/argus?style=flat-square&color=38bdf8&label=Stars"/>
+        <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Linux%20Daemon-10b981?style=flat-square&logo=linux&logoColor=black"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4>💰 <a href="https://myket.ir/app/ir.amirhesambandegan.hesabketab">HesabKetab (حساب کتاب)</a></h4>
       <p>A modern, offline-first personal finance and accounting Android application built with <b>Kotlin</b>, <b>Jetpack Compose</b>, and <b>Room Database</b>. Published on Myket.</p>
       <p>
@@ -57,32 +67,23 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
         <img src="https://img.shields.io/badge/Jetpack%20Compose-38bdf8?style=flat-square"/>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🧩 <a href="https://github.com/ahbandegan/Easify-Android">Easify-Android</a></h4>
-      <p>An open-source utility library for Android & Jetpack Compose providing ready-to-use helpers for networking, biometric authentication, location services, and UI components.</p>
+      <p>An open-source utility library for Android &amp; Jetpack Compose providing ready-to-use helpers for networking, biometric authentication, location services, and UI components.</p>
       <p>
         <img src="https://img.shields.io/github/stars/ahbandegan/Easify-Android?style=flat-square&color=38bdf8&label=Stars"/>
         <img src="https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logo=kotlin&logoColor=black"/>
         <img src="https://img.shields.io/badge/Library-Open%20Source-38bdf8?style=flat-square"/>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h4>⏱️ <a href="https://github.com/ahbandegan/focus_flow">focus_flow</a></h4>
-      <p>A minimalist deep-work timer, focus tracker, and daily productivity companion built with a clean user interface for structured study and work sessions.</p>
+      <h4>⏱️ <a href="https://github.com/ahbandegan/focus_flow">focus_flow</a> &amp; <a href="https://github.com/ahbandegan/nodel-cli">nodel-cli</a></h4>
+      <p><b>focus_flow:</b> Minimalist deep-work timer &amp; productivity app built with Flutter.<br/><b>nodel-cli:</b> Lightweight Node.js CLI file-watcher &amp; auto-reloader for fast backend workflows.</p>
       <p>
-        <img src="https://img.shields.io/github/stars/ahbandegan/focus_flow?style=flat-square&color=38bdf8&label=Stars"/>
         <img src="https://img.shields.io/badge/Flutter-05B5AD?style=flat-square&logo=flutter&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/ahbandegan/nodel-cli">nodel-cli</a> &amp; <a href="https://github.com/ahbandegan/git-lens">git-lens</a></h4>
-      <p><b>nodel-cli:</b> A lightweight Node.js CLI file-watcher & auto-reloader (like nodemon).<br/><b>git-lens:</b> A native Android showcase app consuming the GitHub REST API to inspect profiles & repos.</p>
-      <p>
         <img src="https://img.shields.io/badge/Node.js%20CLI-f1e05a?style=flat-square&logo=nodedotjs&logoColor=black"/>
-        <img src="https://img.shields.io/badge/GitHub%20API-38bdf8?style=flat-square&logo=github&logoColor=black"/>
       </p>
     </td>
   </tr>
@@ -110,7 +111,7 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
   <tr>
     <td align="center" width="26%"><b>⚙️ Backend & Systems</b></td>
     <td align="center" width="74%">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,python,cpp,cs&theme=dark" alt="Backend Stack" />
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,python,cpp&theme=dark" alt="Backend Stack" />
     </td>
   </tr>
   <tr>
@@ -142,9 +143,9 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
 
 #### 🌐 Full-Stack Web & Infrastructure
 - **Modern Web Portals:** Next.js App Router, React Server Components, Tailwind CSS, and shadcn/ui.
-- **Backend & Real-Time APIs:** Node.js, Express, TypeScript, Socket.IO, and Prisma ORM.
+- **Backend & Real-Time APIs:** NestJS, Node.js, Express, TypeScript, Socket.IO, and Prisma ORM.
 - **Data & Caching Layer:** Relational schema design (PostgreSQL / MySQL), MongoDB, and Redis caching.
-- **Linux & DevOps:** Docker containerization, Nginx reverse-proxy configuration, and Linux server administration.
+- **Linux & Systems:** C/C++ daemons, Docker containerization, Nginx reverse-proxy configuration, and Linux server administration.
 
 </td>
 </tr>
@@ -162,7 +163,7 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
     <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ahbandegan&theme=tokyonight&bg_color=050508&title_color=38bdf8&text_color=f4f4f5&border_color=38bdf8&hide_border=false&layout=compact&langs_count=8" alt="Top Languages" />
   </p>
 
-  <img src="https://streak-stats.demolab.com/?user=ahbandegan&theme=tokyonight&background=050508&ring=38bdf8&fire=a855f7&currStreakNum=ffffff&sideNums=ffffff&sideLabels=38bdf8&currStreakLabel=38bdf8&border=38bdf8&hide_border=false" alt="Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=ahbandegan&theme=tokyonight&background=050508&ring=38bdf8&fire=a855f7&currStreakNum=ffffff&sideNums=ffffff&sideLabels=38bdf8&currStreakLabel=38bdf8&border_color=38bdf8&hide_border=false" alt="Streak Stats" />
 
 </div>
 
