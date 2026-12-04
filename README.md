@@ -1,13 +1,13 @@
 <div align="center">
 
-  <!-- Main Title & Role Header (Zero-Breakage Native GitHub Rendering) -->
- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,40:0b192e,100:00e5ff&height=250&section=header&text=AmirHesam%20Bandegan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Architect%20%E2%80%A2%20Mobile%20Engineer&descSize=17&descAlignY=58" width="100%"/>
+  <!-- Main Title & Role Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,40:0b192e,100:00e5ff&height=250&section=header&text=AmirHesam%20Bandegan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Architect%20%E2%80%A2%20Android%20%26%20KMP%20Engineer&descSize=17&descAlignY=58" width="100%"/>
 
-  <p><b>Android & Mobile Engineer  |  Full-Stack Web Developer</b></p>
+  <p><b>Native Android & KMP Engineer  |  Full-Stack Web Developer</b></p>
 
   <!-- Dynamic Typing Subheading -->
   <a href="https://amirhesambandegan.ir">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=750&lines=Native+Android+Development+(Kotlin+%26+Jetpack+Compose);Full-Stack+Web+Engineering+(NestJS+%7C+Next.js+%7C+TypeScript);Creator+of+Argus%2C+HesabKetab+%26+Easify-Android;Sharing+Knowledge+on+CodeCast+(YouTube+%26+Telegram)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=780&lines=Native+Android+%26+KMP+(Kotlin+%7C+Jetpack+Compose);Full-Stack+Web+%26+Real-Time+(NestJS+%7C+Next.js+%7C+Socket.IO);Creator+of+Pigeon+Messenger%2C+Iris+%26+Easify-Android;Sharing+Engineering+Insights+on+CodeCast" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -26,22 +26,25 @@
     <a href="https://github.com/ahbandegan?tab=followers">
       <img src="https://img.shields.io/github/followers/ahbandegan?style=for-the-badge&color=38bdf8&label=FOLLOWERS&labelColor=050508" alt="Followers"/>
     </a>
-    
   </p>
-<a href="https://wakatime.com/@2591fd8f-4a21-4db0-8070-2b82d47af235"><img src="https://wakatime.com/badge/user/2591fd8f-4a21-4db0-8070-2b82d47af235.svg" alt="Total time coded since Aug 30 2026" /></a>
+
+  <a href="https://wakatime.com/@2591fd8f-4a21-4db0-8070-2b82d47af235">
+    <img src="https://wakatime.com/badge/user/2591fd8f-4a21-4db0-8070-2b82d47af235.svg" alt="Total time coded since Aug 30 2026" />
+  </a>
+
 </div>
 
 ---
 
 ### ⚡ About Me
 
-I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native Android (Kotlin & Jetpack Compose)**, **Cross-Platform Mobile (Flutter)**, and **Full-Stack Web Engineering (NestJS, Next.js & Node.js)**. I love turning complex ideas into fast, well-crafted, and scalable products.
+I'm **AmirHesam Bandegan**, a **Software Engineer** specializing in **Native Android & Kotlin Multiplatform (Jetpack Compose / Compose Multiplatform)**, **Cross-Platform Mobile (Flutter)**, and **Full-Stack Web Engineering (NestJS, Next.js & TypeScript)**. I build fast, lightweight, and maintainable systems from first principles.
 
-- 🛡️ **Creator of [Argus](https://github.com/ahbandegan/argus):** A lightweight C/C++ Linux server security & audit daemon engineered for real-time system telemetry and low-overhead monitoring.
-- 🚀 **Creator of [HesabKetab](https://myket.ir/app/ir.amirhesambandegan.hesabketab):** A comprehensive personal finance & accounting Android app published on Myket.
-- 📦 **Open-Source Maintainer:** Building developer tools & libraries like **[Easify-Android](https://github.com/ahbandegan/Easify-Android)** and **[nodel-cli](https://github.com/ahbandegan/nodel-cli)**.
-- 🎥 **Content Creator at CodeCast:** Sharing Android architecture tutorials, programming insights, and dev tips on **[YouTube](https://youtube.com/@AHbandegan)** and **[Telegram](https://t.me/CodeCast202)**.
-- 🏛️ **Engineering Focus:** Clean Architecture, MVVM/MVI, offline-first mobile apps, reactive UI systems, and high-throughput REST/WebSocket APIs.
+- 🕊️ **Creator of Pigeon Messenger:** A decentralized, peer-to-peer encrypted messenger built with **Kotlin Multiplatform**, UDP NAT hole-punching, and X25519 / ChaCha20-Poly1305 end-to-end encryption.
+- ⚡ **Creator of Iris (`iris-sdk`):** A real-time event & messaging infrastructure powered by a **NestJS + Socket.IO** backend and a **KMP client SDK** targeting Android and Desktop.
+- 🎓 **Co-Building Tinkera:** A Persian programming education platform featuring OTP authentication, a **Jetpack Compose** Android client, and a **NestJS + Prisma + PostgreSQL** backend.
+- 📦 **Open-Source Maintainer:** Author of **[Easify-Android](https://github.com/ahbandegan/Easify-Android)** (modular Jetpack Compose toolkit), **[HesabKetab](https://myket.ir/app/ir.amirhesambandegan.hesabketab)**, and **[nodel-cli](https://github.com/ahbandegan/nodel-cli)**.
+- 🎥 **Content Creator at CodeCast:** Publishing Android roadmaps, software architecture deep dives, and developer utilities on **[YouTube](https://youtube.com/@AHbandegan)** and **[Telegram](https://t.me/CodeCast202)**.
 
 ---
 
@@ -50,40 +53,40 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/ahbandegan/argus">Argus Security Daemon</a></h4>
-      <p>A lightweight, zero-bloat Linux server security &amp; audit daemon written in <b>C/C++</b> for real-time system telemetry, log auditing, and low-overhead resource monitoring.</p>
+      <h4>🕊️ Pigeon Messenger (P2P Encrypted)</h4>
+      <p>Decentralized peer-to-peer encrypted messenger engineered with <b>Kotlin Multiplatform</b> &amp; <b>Compose Multiplatform</b>, featuring UDP NAT hole-punching, <b>X25519 / ChaCha20-Poly1305</b> cryptography, and Room persistence.</p>
       <p>
-        <img src="https://img.shields.io/github/stars/ahbandegan/argus?style=flat-square&color=38bdf8&label=Stars"/>
-        <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Linux%20Daemon-10b981?style=flat-square&logo=linux&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+        <img src="https://img.shields.io/badge/P2P%20%2F%20E2EE-10b981?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Compose%20MP-38bdf8?style=flat-square"/>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>💰 <a href="https://myket.ir/app/ir.amirhesambandegan.hesabketab">HesabKetab (حساب کتاب)</a></h4>
-      <p>A modern, offline-first personal finance and accounting Android application built with <b>Kotlin</b>, <b>Jetpack Compose</b>, and <b>Room Database</b>. Published on Myket.</p>
+      <h4>⚡ Iris &amp; iris-sdk (Real-Time Engine)</h4>
+      <p>Low-latency real-time messaging &amp; event infrastructure combining a <b>NestJS + Socket.IO</b> server with a multiplatform <b>Kotlin (Android &amp; Desktop)</b> client SDK and custom binary/ack protocols.</p>
       <p>
-        <img src="https://img.shields.io/badge/Android-10b981?style=flat-square&logo=android&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logo=kotlin&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Jetpack%20Compose-38bdf8?style=flat-square"/>
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+        <img src="https://img.shields.io/badge/KMP%20SDK-38bdf8?style=flat-square"/>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🧩 <a href="https://github.com/ahbandegan/Easify-Android">Easify-Android</a></h4>
-      <p>An open-source utility library for Android &amp; Jetpack Compose providing ready-to-use helpers for networking, biometric authentication, location services, and UI components.</p>
+      <p>Open-source modular library for Android &amp; Jetpack Compose providing ready-to-use modules for networking, biometric authentication, form validation, and reactive UI components.</p>
       <p>
         <img src="https://img.shields.io/github/stars/ahbandegan/Easify-Android?style=flat-square&color=38bdf8&label=Stars"/>
         <img src="https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logo=kotlin&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Library-Open%20Source-38bdf8?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Jetpack%20Compose-38bdf8?style=flat-square"/>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⏱️ <a href="https://github.com/ahbandegan/focus_flow">focus_flow</a> &amp; <a href="https://github.com/ahbandegan/nodel-cli">nodel-cli</a></h4>
-      <p><b>focus_flow:</b> Minimalist deep-work timer &amp; productivity app built with Flutter.<br/><b>nodel-cli:</b> Lightweight Node.js CLI file-watcher &amp; auto-reloader for fast backend workflows.</p>
+      <h4>💰 <a href="https://myket.ir/app/ir.amirhesambandegan.hesabketab">HesabKetab</a> &amp; <a href="https://github.com/ahbandegan/focus_flow">FocusFlow</a></h4>
+      <p><b>HesabKetab:</b> Offline-first personal finance Android app built with Kotlin, Jetpack Compose &amp; Room (Published on Myket).<br/><b>FocusFlow:</b> Minimalist Pomodoro &amp; task manager built with Flutter &amp; BLoC.</p>
       <p>
+        <img src="https://img.shields.io/badge/Android-10b981?style=flat-square&logo=android&logoColor=black"/>
         <img src="https://img.shields.io/badge/Flutter-05B5AD?style=flat-square&logo=flutter&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Node.js%20CLI-f1e05a?style=flat-square&logo=nodedotjs&logoColor=black"/>
       </p>
     </td>
   </tr>
@@ -97,25 +100,25 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
 
 <table>
   <tr>
-    <td align="center" width="26%"><b>📱 Mobile (Native & Cross)</b></td>
+    <td align="center" width="26%"><b>📱 Mobile &amp; Multiplatform</b></td>
     <td align="center" width="74%">
-      <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart&theme=dark" alt="Mobile Stack" />
+      <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,gradle&theme=dark" alt="Mobile Stack" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="26%"><b>🌐 Frontend & Web</b></td>
+    <td align="center" width="26%"><b>🌐 Frontend &amp; Web</b></td>
     <td align="center" width="74%">
       <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&theme=dark" alt="Frontend Stack" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="26%"><b>⚙️ Backend & APIs</b></td>
+    <td align="center" width="26%"><b>⚙️ Backend &amp; Real-Time</b></td>
     <td align="center" width="74%">
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma&theme=dark" alt="Backend Stack" />
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,graphql&theme=dark" alt="Backend Stack" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="26%"><b>🗄️ Databases & DevOps</b></td>
+    <td align="center" width="26%"><b>🗄️ Databases &amp; DevOps</b></td>
     <td align="center" width="74%">
       <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,git,github&theme=dark" alt="DevOps Stack" />
     </td>
@@ -132,20 +135,20 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
 <tr>
 <td width="50%" valign="top">
 
-#### 📱 Android & Mobile Architecture
-- **Modern Native Stack:** Kotlin, Coroutines, Flow, Jetpack Compose, Koin DI, Ktor, and Room SQLite.
-- **Cross-Platform (Flutter):** Reactive state management using BLoC & Riverpod, Drift DB, and GoRouter.
-- **UI/UX Craftsmanship:** Dark glassmorphic interfaces, smooth 60fps transitions, and Material 3 design systems.
-- **Offline-First Reliability:** Local persistence, background syncing, and resilient error handling.
+#### 📱 Android &amp; KMP Architecture
+- **Modern Native &amp; Shared Stack:** Kotlin, Coroutines, Flow, Jetpack Compose, Compose Multiplatform, Koin DI, Ktor, and Room SQLite.
+- **Cross-Platform (Flutter):** Clean Architecture with BLoC &amp; Riverpod, Drift DB, and GoRouter.
+- **UI/UX Craftsmanship:** Material 3 design systems, custom animations, and smooth 60fps reactive interfaces.
+- **Offline-First &amp; Networking:** Local persistence, background workers, and encrypted P2P/WebSocket communication.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🌐 Full-Stack Web & Infrastructure
-- **Modern Web Portals:** Next.js App Router, React Server Components, Tailwind CSS, and shadcn/ui.
-- **Backend & Real-Time APIs:** NestJS, Node.js, Express, TypeScript, Socket.IO, and Prisma ORM.
-- **Data & Caching Layer:** Relational schema design (PostgreSQL / MySQL), MongoDB, and Redis caching.
-- **Linux & DevOps:** Docker containerization, Nginx reverse-proxy configuration, and Linux server administration.
+#### 🌐 Full-Stack Web &amp; Infrastructure
+- **Modern Web Portals:** Next.js App Router, React Server Components, TypeScript, and Tailwind CSS.
+- **Scalable APIs &amp; Real-Time:** NestJS, Node.js, Express, Socket.IO, Prisma ORM, and JWT/OTP authentication flows.
+- **Data &amp; Caching Layer:** Relational schema design (PostgreSQL / MySQL), MongoDB, and Redis caching.
+- **Linux &amp; Deployment:** Docker containerization, Nginx reverse-proxy setup, and VPS server management.
 
 </td>
 </tr>
@@ -169,11 +172,11 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
 
 ---
 
-### 🌐 Community & Direct Contact
+### 🌐 Community &amp; Direct Contact
 
 <div align="center">
 
-  <p>Join our <b>CodeCast</b> developer community or reach out directly for collaborations & projects:</p>
+  <p>Join our <b>CodeCast</b> developer community or reach out directly for collaborations &amp; remote opportunities:</p>
 
   <a href="https://amirhesambandegan.ir">
     <img src="https://img.shields.io/badge/Portfolio-amirhesambandegan.ir-38bdf8?style=for-the-badge&logo=safari&logoColor=050508&labelColor=ffffff" alt="Website"/>
