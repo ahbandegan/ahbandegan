@@ -111,7 +111,7 @@ I'm **AmirHesam Bandegan**, a **Software Developer** specializing in **Native An
   <tr>
     <td align="center" width="26%"><b>⚙️ Backend & APIs</b></td>
     <td align="center" width="74%">
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,python&theme=dark" alt="Backend Stack" />
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma&theme=dark" alt="Backend Stack" />
     </td>
   </tr>
   <tr>
